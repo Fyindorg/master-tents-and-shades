@@ -1,0 +1,439 @@
+[2024-10-11 11:14:59] [class-ss-archive-creation-job.php:83] Starting a job; no job is presently running
+[2024-10-11 11:14:59] [class-ss-archive-creation-job.php:84] Here's our task list: setup, fetch_urls, generate_404, create_zip_archive, wrapup
+[2024-10-11 11:14:59] [class-ss-archive-creation-job.php:102] Pushing first task to queue: setup
+[2024-10-11 11:15:03] [class-ss-archive-creation-job.php:136] Current task: setup
+[2024-10-11 11:15:03] [class-ss-archive-creation-job.php:153] Performing task: setup
+[2024-10-11 11:15:03] [class-ss-task.php:44] Status message: [setup] Setting up
+[2024-10-11 11:15:03] [class-ss-setup-task.php:33] Creating archive directory: /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/
+[2024-10-11 11:15:03] [class-ss-setup-task.php:72] Adding origin URL to queue: https://mastertentsandshades.com/
+[2024-10-11 11:15:03] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/sitemap.xml
+[2024-10-11 11:15:03] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/post-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/page-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/attachment-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/editor-story-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/editor-popup-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/editor-template-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/aioseo-location-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/category-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/post_tag-sitemap.xml
+[2024-10-11 11:15:04] [class-aio-seo-integration.php:80] Adding sitemap URL to queue: https://mastertentsandshades.com/aioseo-location-category-sitemap.xml
+[2024-10-11 11:15:04] [class-ss-archive-creation-job.php:175] We've found our next task: fetch_urls
+[2024-10-11 11:15:04] [class-ss-archive-creation-job.php:136] Current task: fetch_urls
+[2024-10-11 11:15:04] [class-ss-archive-creation-job.php:153] Performing task: fetch_urls
+[2024-10-11 11:15:04] [class-ss-fetch-urls-task.php:69] Total pages: 12; Pages remaining: 12
+[2024-10-11 11:15:04] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/
+[2024-10-11 11:15:04] [class-ss-task.php:58] [PAGES STATUS] Remaining:12; Total: 12
+[2024-10-11 11:15:04] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 11:15:04] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670908b853375-M1aat4.tmp
+[2024-10-11 11:15:04] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/?simply_static_page=1
+[2024-10-11 11:15:04] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/?simply_static_page=1
+[2024-10-11 11:15:16] [class-ss-url-fetcher.php:103] Filesize: 597890 bytes
+[2024-10-11 11:15:16] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/html; charset=UTF-8
+[2024-10-11 11:15:16] [class-ss-url-fetcher.php:233] New filename for static page: index.html
+[2024-10-11 11:15:16] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670908b853375-M1aat4.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/index.html
+[2024-10-11 11:15:16] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 11:15:17] [class-ss-fetch-urls-task.php:159] Adding 102 URLs to the queue
+[2024-10-11 12:28:09] [class-ss-archive-creation-job.php:136] Current task: fetch_urls
+[2024-10-11 12:28:09] [class-ss-archive-creation-job.php:153] Performing task: fetch_urls
+[2024-10-11 12:28:09] [class-ss-fetch-urls-task.php:69] Total pages: 15; Pages remaining: 14
+[2024-10-11 12:28:09] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/sitemap.xml
+[2024-10-11 12:28:09] [class-ss-task.php:58] [PAGES STATUS] Remaining:14; Total: 15
+[2024-10-11 12:28:09] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:09] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919d96c0ef-vPkzcC.tmp
+[2024-10-11 12:28:09] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/sitemap.xml?simply_static_page=2
+[2024-10-11 12:28:09] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/sitemap.xml?simply_static_page=2
+[2024-10-11 12:28:10] [class-ss-url-fetcher.php:103] Filesize: 854 bytes
+[2024-10-11 12:28:10] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:10] [class-ss-url-fetcher.php:233] New filename for static page: sitemap.xml
+[2024-10-11 12:28:10] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919d96c0ef-vPkzcC.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/sitemap.xml
+[2024-10-11 12:28:10] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:10] [class-ss-fetch-urls-task.php:159] Adding 4 URLs to the queue
+[2024-10-11 12:28:10] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:10] [class-ss-page.php:119] Checking Content Identical:c7e51281d2a6f63611159b5e0aaa0ce3408b4bdb===. Value: FALSE
+[2024-10-11 12:28:10] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/post-sitemap.xml
+[2024-10-11 12:28:10] [class-ss-task.php:58] [PAGES STATUS] Remaining:13; Total: 15
+[2024-10-11 12:28:10] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:10] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919da696ee-HCKAKh.tmp
+[2024-10-11 12:28:10] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/post-sitemap.xml?simply_static_page=3
+[2024-10-11 12:28:10] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/post-sitemap.xml?simply_static_page=3
+[2024-10-11 12:28:11] [class-ss-url-fetcher.php:103] Filesize: 3911 bytes
+[2024-10-11 12:28:11] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:11] [class-ss-url-fetcher.php:233] New filename for static page: post-sitemap.xml
+[2024-10-11 12:28:11] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919da696ee-HCKAKh.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/post-sitemap.xml
+[2024-10-11 12:28:11] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:11] [class-ss-fetch-urls-task.php:159] Adding 17 URLs to the queue
+[2024-10-11 12:28:11] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:11] [class-ss-page.php:119] Checking Content Identical:30e6a55f59654be623305d7fe90ee289f8b8a148===. Value: FALSE
+[2024-10-11 12:28:11] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/page-sitemap.xml
+[2024-10-11 12:28:11] [class-ss-task.php:58] [PAGES STATUS] Remaining:12; Total: 15
+[2024-10-11 12:28:11] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:11] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919db582a4-Uuf8aT.tmp
+[2024-10-11 12:28:11] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/page-sitemap.xml?simply_static_page=4
+[2024-10-11 12:28:11] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/page-sitemap.xml?simply_static_page=4
+[2024-10-11 12:28:12] [class-ss-url-fetcher.php:103] Filesize: 16853 bytes
+[2024-10-11 12:28:12] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:12] [class-ss-url-fetcher.php:233] New filename for static page: page-sitemap.xml
+[2024-10-11 12:28:12] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919db582a4-Uuf8aT.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/page-sitemap.xml
+[2024-10-11 12:28:12] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:12] [class-ss-fetch-urls-task.php:159] Adding 76 URLs to the queue
+[2024-10-11 12:28:12] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:12] [class-ss-page.php:119] Checking Content Identical:da985d40c29d19ad3296f358357db66dae26cc90===. Value: FALSE
+[2024-10-11 12:28:12] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/attachment-sitemap.xml
+[2024-10-11 12:28:12] [class-ss-task.php:58] [PAGES STATUS] Remaining:11; Total: 15
+[2024-10-11 12:28:12] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:12] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919dc8fc40-pnQVAa.tmp
+[2024-10-11 12:28:12] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/attachment-sitemap.xml?simply_static_page=5
+[2024-10-11 12:28:12] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/attachment-sitemap.xml?simply_static_page=5
+[2024-10-11 12:28:13] [class-ss-url-fetcher.php:103] Filesize: 482 bytes
+[2024-10-11 12:28:13] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:13] [class-ss-url-fetcher.php:233] New filename for static page: attachment-sitemap.xml
+[2024-10-11 12:28:13] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919dc8fc40-pnQVAa.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/attachment-sitemap.xml
+[2024-10-11 12:28:13] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:13] [class-ss-fetch-urls-task.php:159] Adding 1 URLs to the queue
+[2024-10-11 12:28:13] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:13] [class-ss-page.php:119] Checking Content Identical:26ccdcb61d054d8d6ec3671f3c5da5f0cb759c9a===. Value: FALSE
+[2024-10-11 12:28:13] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/editor-story-sitemap.xml
+[2024-10-11 12:28:13] [class-ss-task.php:58] [PAGES STATUS] Remaining:10; Total: 15
+[2024-10-11 12:28:13] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:13] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919dd8a93c-92kOk7.tmp
+[2024-10-11 12:28:13] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/editor-story-sitemap.xml?simply_static_page=6
+[2024-10-11 12:28:13] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/editor-story-sitemap.xml?simply_static_page=6
+[2024-10-11 12:28:14] [class-ss-url-fetcher.php:103] Filesize: 484 bytes
+[2024-10-11 12:28:14] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:14] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:14] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919de6f0b3-3pOhy0.tmp
+[2024-10-11 12:28:14] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/editor-story-sitemap.xml
+[2024-10-11 12:28:15] [class-ss-url-fetcher.php:103] Filesize: 484 bytes
+[2024-10-11 12:28:15] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:15] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:15] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/editor-popup-sitemap.xml
+[2024-10-11 12:28:15] [class-ss-task.php:58] [PAGES STATUS] Remaining:9; Total: 15
+[2024-10-11 12:28:15] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:15] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919df613c4-msh6W3.tmp
+[2024-10-11 12:28:15] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/editor-popup-sitemap.xml?simply_static_page=7
+[2024-10-11 12:28:15] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/editor-popup-sitemap.xml?simply_static_page=7
+[2024-10-11 12:28:16] [class-ss-url-fetcher.php:103] Filesize: 484 bytes
+[2024-10-11 12:28:16] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:16] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:16] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919e030cf4-i5fMox.tmp
+[2024-10-11 12:28:16] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/editor-popup-sitemap.xml
+[2024-10-11 12:28:18] [class-ss-url-fetcher.php:103] Filesize: 484 bytes
+[2024-10-11 12:28:18] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:18] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:18] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/editor-template-sitemap.xml
+[2024-10-11 12:28:18] [class-ss-task.php:58] [PAGES STATUS] Remaining:8; Total: 15
+[2024-10-11 12:28:18] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:18] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919e2320a5-1oRqc6.tmp
+[2024-10-11 12:28:18] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/editor-template-sitemap.xml?simply_static_page=8
+[2024-10-11 12:28:18] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/editor-template-sitemap.xml?simply_static_page=8
+[2024-10-11 12:28:19] [class-ss-url-fetcher.php:103] Filesize: 487 bytes
+[2024-10-11 12:28:19] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:19] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:19] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919e377ef9-WwnVb1.tmp
+[2024-10-11 12:28:19] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/editor-template-sitemap.xml
+[2024-10-11 12:28:20] [class-ss-url-fetcher.php:103] Filesize: 487 bytes
+[2024-10-11 12:28:20] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:20] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:20] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/aioseo-location-sitemap.xml
+[2024-10-11 12:28:20] [class-ss-task.php:58] [PAGES STATUS] Remaining:7; Total: 15
+[2024-10-11 12:28:20] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:20] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919e4c22fb-iW55p8.tmp
+[2024-10-11 12:28:20] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/aioseo-location-sitemap.xml?simply_static_page=9
+[2024-10-11 12:28:20] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/aioseo-location-sitemap.xml?simply_static_page=9
+[2024-10-11 12:28:21] [class-ss-url-fetcher.php:103] Filesize: 487 bytes
+[2024-10-11 12:28:21] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:21] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:21] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919e5bf297-eirNFO.tmp
+[2024-10-11 12:28:21] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/aioseo-location-sitemap.xml
+[2024-10-11 12:28:23] [class-ss-url-fetcher.php:103] Filesize: 487 bytes
+[2024-10-11 12:28:23] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:23] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:23] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/category-sitemap.xml
+[2024-10-11 12:28:23] [class-ss-task.php:58] [PAGES STATUS] Remaining:6; Total: 15
+[2024-10-11 12:28:23] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:23] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919e70be55-Z662CG.tmp
+[2024-10-11 12:28:23] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/category-sitemap.xml?simply_static_page=10
+[2024-10-11 12:28:23] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/category-sitemap.xml?simply_static_page=10
+[2024-10-11 12:28:24] [class-ss-url-fetcher.php:103] Filesize: 1446 bytes
+[2024-10-11 12:28:24] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:24] [class-ss-url-fetcher.php:233] New filename for static page: category-sitemap.xml
+[2024-10-11 12:28:24] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919e70be55-Z662CG.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/category-sitemap.xml
+[2024-10-11 12:28:24] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:24] [class-ss-fetch-urls-task.php:159] Adding 5 URLs to the queue
+[2024-10-11 12:28:24] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:24] [class-ss-page.php:119] Checking Content Identical:f87deb9138b176f6e35efb978bc7e60d0f968280===. Value: FALSE
+[2024-10-11 12:28:24] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/post_tag-sitemap.xml
+[2024-10-11 12:28:24] [class-ss-task.php:58] [PAGES STATUS] Remaining:5; Total: 15
+[2024-10-11 12:28:24] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:24] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919e838a41-xbZqSP.tmp
+[2024-10-11 12:28:24] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/post_tag-sitemap.xml?simply_static_page=11
+[2024-10-11 12:28:24] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/post_tag-sitemap.xml?simply_static_page=11
+[2024-10-11 12:28:25] [class-ss-url-fetcher.php:103] Filesize: 480 bytes
+[2024-10-11 12:28:25] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:25] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:25] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919e946be7-875Qt1.tmp
+[2024-10-11 12:28:25] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/post_tag-sitemap.xml
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:103] Filesize: 480 bytes
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:26] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/aioseo-location-category-sitemap.xml
+[2024-10-11 12:28:26] [class-ss-task.php:58] [PAGES STATUS] Remaining:4; Total: 15
+[2024-10-11 12:28:26] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919ea08b9e-2EVH6I.tmp
+[2024-10-11 12:28:26] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/aioseo-location-category-sitemap.xml?simply_static_page=12
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/aioseo-location-category-sitemap.xml?simply_static_page=12
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:103] Filesize: 496 bytes
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919eaee058-uESkbO.tmp
+[2024-10-11 12:28:26] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/aioseo-location-category-sitemap.xml
+[2024-10-11 12:28:28] [class-ss-url-fetcher.php:103] Filesize: 496 bytes
+[2024-10-11 12:28:28] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:28] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:28] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/about/
+[2024-10-11 12:28:28] [class-ss-task.php:58] [PAGES STATUS] Remaining:3; Total: 15
+[2024-10-11 12:28:28] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:28] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919ec35c0d-c7Kr7n.tmp
+[2024-10-11 12:28:28] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/about/?simply_static_page=13
+[2024-10-11 12:28:28] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/about/?simply_static_page=13
+[2024-10-11 12:28:31] [class-ss-url-fetcher.php:103] Filesize: 558295 bytes
+[2024-10-11 12:28:31] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:31] [class-ss-url-fetcher.php:233] New filename for static page: about/index.html
+[2024-10-11 12:28:31] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919ec35c0d-c7Kr7n.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/about/index.html
+[2024-10-11 12:28:31] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:32] [class-ss-fetch-urls-task.php:159] Adding 72 URLs to the queue
+[2024-10-11 12:28:33] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:33] [class-ss-page.php:119] Checking Content Identical:54a0e6ef3be56ce8119fb54529344f6ce6cf2962===. Value: FALSE
+[2024-10-11 12:28:33] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/clients/
+[2024-10-11 12:28:33] [class-ss-task.php:58] [PAGES STATUS] Remaining:2; Total: 15
+[2024-10-11 12:28:33] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:33] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919f1abb65-AGBbAx.tmp
+[2024-10-11 12:28:33] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/clients/?simply_static_page=14
+[2024-10-11 12:28:33] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/clients/?simply_static_page=14
+[2024-10-11 12:28:37] [class-ss-url-fetcher.php:103] Filesize: 575032 bytes
+[2024-10-11 12:28:37] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:37] [class-ss-url-fetcher.php:233] New filename for static page: clients/index.html
+[2024-10-11 12:28:37] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919f1abb65-AGBbAx.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/clients/index.html
+[2024-10-11 12:28:37] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:37] [class-ss-fetch-urls-task.php:159] Adding 83 URLs to the queue
+[2024-10-11 12:28:38] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:38] [class-ss-page.php:119] Checking Content Identical:68ca61d9e23aef0dff2b3ab08df19d35a7239e69===. Value: FALSE
+[2024-10-11 12:28:38] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/download-catalogue/
+[2024-10-11 12:28:38] [class-ss-task.php:58] [PAGES STATUS] Remaining:1; Total: 15
+[2024-10-11 12:28:38] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:38] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919f6172f4-EdkFTz.tmp
+[2024-10-11 12:28:38] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/download-catalogue/?simply_static_page=15
+[2024-10-11 12:28:38] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/download-catalogue/?simply_static_page=15
+[2024-10-11 12:28:39] [class-ss-url-fetcher.php:103] Filesize: 500762 bytes
+[2024-10-11 12:28:39] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:39] [class-ss-url-fetcher.php:233] New filename for static page: download-catalogue/index.html
+[2024-10-11 12:28:39] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919f6172f4-EdkFTz.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/download-catalogue/index.html
+[2024-10-11 12:28:39] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:40] [class-ss-fetch-urls-task.php:159] Adding 72 URLs to the queue
+[2024-10-11 12:28:40] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:40] [class-ss-page.php:119] Checking Content Identical:1a3ad5c83a081d2a7f971e1d8909d0793065b435===. Value: FALSE
+[2024-10-11 12:28:40] [class-ss-task.php:44] Status message: [fetch_urls] Fetched 1 of 15 pages/files
+[2024-10-11 12:28:40] [class-ss-archive-creation-job.php:181] We're not done with the fetch_urls task yet
+[2024-10-11 12:28:42] [class-ss-archive-creation-job.php:136] Current task: fetch_urls
+[2024-10-11 12:28:42] [class-ss-archive-creation-job.php:153] Performing task: fetch_urls
+[2024-10-11 12:28:42] [class-ss-fetch-urls-task.php:69] Total pages: 198; Pages remaining: 183
+[2024-10-11 12:28:42] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/default-sitemap.xsl
+[2024-10-11 12:28:42] [class-ss-task.php:58] [PAGES STATUS] Remaining:50; Total: 198
+[2024-10-11 12:28:42] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:42] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919fa4a8a7-9ouPYH.tmp
+[2024-10-11 12:28:42] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/default-sitemap.xsl?simply_static_page=16
+[2024-10-11 12:28:42] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/default-sitemap.xsl?simply_static_page=16
+[2024-10-11 12:28:43] [class-ss-url-fetcher.php:103] Filesize: 13738 bytes
+[2024-10-11 12:28:43] [class-ss-url-fetcher.php:119] http_status_code: 200 | content_type: text/xml; charset=UTF-8
+[2024-10-11 12:28:43] [class-ss-url-fetcher.php:233] New filename for static page: default-sitemap.xsl
+[2024-10-11 12:28:43] [class-ss-url-fetcher.php:143] Renaming temp file from /tmp/670919fa4a8a7-9ouPYH.tmp to /home/mastpaer/public_html/wp-content/uploads/simply-static/temp-files/simply-static-1-1728645299/default-sitemap.xsl
+[2024-10-11 12:28:43] [class-ss-fetch-urls-task.php:152] Extracting URLs and replacing URLs in the static file
+[2024-10-11 12:28:43] [class-ss-fetch-urls-task.php:159] Adding 2 URLs to the queue
+[2024-10-11 12:28:43] [class-ss-fetch-urls-task.php:170] We're saving this URL; keeping the static file
+[2024-10-11 12:28:43] [class-ss-page.php:119] Checking Content Identical:3df6541e4b222a60626ff00b8678b88fa1edead6===. Value: FALSE
+[2024-10-11 12:28:43] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/post-sitemap.xml]]>
+[2024-10-11 12:28:43] [class-ss-task.php:58] [PAGES STATUS] Remaining:49; Total: 198
+[2024-10-11 12:28:43] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:43] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919fb2b55f-JxULr5.tmp
+[2024-10-11 12:28:43] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/post-sitemap.xml]]>?simply_static_page=17
+[2024-10-11 12:28:43] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/post-sitemap.xml]]>?simply_static_page=17
+[2024-10-11 12:28:44] [class-ss-url-fetcher.php:103] Filesize: 124344 bytes
+[2024-10-11 12:28:44] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:44] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:44] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919fc6575f-TjiXFG.tmp
+[2024-10-11 12:28:44] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/post-sitemap.xml]]>
+[2024-10-11 12:28:45] [class-ss-url-fetcher.php:103] Filesize: 124310 bytes
+[2024-10-11 12:28:45] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:45] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:45] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/page-sitemap.xml]]>
+[2024-10-11 12:28:45] [class-ss-task.php:58] [PAGES STATUS] Remaining:48; Total: 198
+[2024-10-11 12:28:45] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:45] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919fd835e8-sSqyoJ.tmp
+[2024-10-11 12:28:45] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/page-sitemap.xml]]>?simply_static_page=18
+[2024-10-11 12:28:45] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/page-sitemap.xml]]>?simply_static_page=18
+[2024-10-11 12:28:46] [class-ss-url-fetcher.php:103] Filesize: 124344 bytes
+[2024-10-11 12:28:46] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:46] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:46] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/670919fede9a3-kHisUu.tmp
+[2024-10-11 12:28:46] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/page-sitemap.xml]]>
+[2024-10-11 12:28:48] [class-ss-url-fetcher.php:103] Filesize: 124310 bytes
+[2024-10-11 12:28:48] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:48] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:48] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/category-sitemap.xml]]>
+[2024-10-11 12:28:48] [class-ss-task.php:58] [PAGES STATUS] Remaining:47; Total: 198
+[2024-10-11 12:28:48] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:48] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a00a6b7d-jYsBDV.tmp
+[2024-10-11 12:28:48] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/category-sitemap.xml]]>?simply_static_page=19
+[2024-10-11 12:28:48] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/category-sitemap.xml]]>?simply_static_page=19
+[2024-10-11 12:28:50] [class-ss-url-fetcher.php:103] Filesize: 124380 bytes
+[2024-10-11 12:28:50] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:50] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:50] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a020faf4-S4XWOZ.tmp
+[2024-10-11 12:28:50] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/category-sitemap.xml]]>
+[2024-10-11 12:28:51] [class-ss-url-fetcher.php:103] Filesize: 124346 bytes
+[2024-10-11 12:28:51] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:51] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:51] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/blogs/]]>
+[2024-10-11 12:28:51] [class-ss-task.php:58] [PAGES STATUS] Remaining:46; Total: 198
+[2024-10-11 12:28:51] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:51] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a03d6ba0-eKYYqo.tmp
+[2024-10-11 12:28:51] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/blogs/]]>?simply_static_page=20
+[2024-10-11 12:28:51] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/blogs/]]>?simply_static_page=20
+[2024-10-11 12:28:54] [class-ss-url-fetcher.php:103] Filesize: 124263 bytes
+[2024-10-11 12:28:54] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:54] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:54] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a067986e-HY6Pup.tmp
+[2024-10-11 12:28:54] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/blogs/]]>
+[2024-10-11 12:28:56] [class-ss-url-fetcher.php:103] Filesize: 124229 bytes
+[2024-10-11 12:28:56] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:56] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:56] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/why-is-car-parking-shade-important-in-dubai/]]>
+[2024-10-11 12:28:56] [class-ss-task.php:58] [PAGES STATUS] Remaining:45; Total: 198
+[2024-10-11 12:28:56] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:56] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a086ec16-PI3gN2.tmp
+[2024-10-11 12:28:56] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/why-is-car-parking-shade-important-in-dubai/]]>?simply_static_page=21
+[2024-10-11 12:28:56] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/why-is-car-parking-shade-important-in-dubai/]]>?simply_static_page=21
+[2024-10-11 12:28:57] [class-ss-url-fetcher.php:103] Filesize: 107 bytes
+[2024-10-11 12:28:57] [class-ss-url-fetcher.php:119] http_status_code: 502 | content_type: text/html
+[2024-10-11 12:28:57] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:57] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Car-Parking-Shade-Suppliers.webp]]>
+[2024-10-11 12:28:57] [class-ss-task.php:58] [PAGES STATUS] Remaining:44; Total: 198
+[2024-10-11 12:28:57] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:57] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a09621b0-vtika0.tmp
+[2024-10-11 12:28:57] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/wp-content/uploads/2024/07/Car-Parking-Shade-Suppliers.webp]]>?simply_static_page=22
+[2024-10-11 12:28:57] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Car-Parking-Shade-Suppliers.webp]]>?simply_static_page=22
+[2024-10-11 12:28:58] [class-ss-url-fetcher.php:103] Filesize: 125689 bytes
+[2024-10-11 12:28:58] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:58] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:58] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a0a7511a-0LYRCO.tmp
+[2024-10-11 12:28:58] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Car-Parking-Shade-Suppliers.webp]]>
+[2024-10-11 12:28:59] [class-ss-url-fetcher.php:103] Filesize: 125655 bytes
+[2024-10-11 12:28:59] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:28:59] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:28:59] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/5-popular-types-of-car-parking-shades-in-dubai/]]>
+[2024-10-11 12:28:59] [class-ss-task.php:58] [PAGES STATUS] Remaining:43; Total: 198
+[2024-10-11 12:28:59] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:28:59] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a0b6213b-9J8AE2.tmp
+[2024-10-11 12:28:59] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/5-popular-types-of-car-parking-shades-in-dubai/]]>?simply_static_page=23
+[2024-10-11 12:28:59] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/5-popular-types-of-car-parking-shades-in-dubai/]]>?simply_static_page=23
+[2024-10-11 12:29:00] [class-ss-url-fetcher.php:103] Filesize: 124632 bytes
+[2024-10-11 12:29:00] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:00] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:00] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a0c285ff-ipJB1R.tmp
+[2024-10-11 12:29:00] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/5-popular-types-of-car-parking-shades-in-dubai/]]>
+[2024-10-11 12:29:01] [class-ss-url-fetcher.php:103] Filesize: 124598 bytes
+[2024-10-11 12:29:01] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:01] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:01] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/is-it-good-to-park-your-car-in-the-shade/]]>
+[2024-10-11 12:29:01] [class-ss-task.php:58] [PAGES STATUS] Remaining:42; Total: 198
+[2024-10-11 12:29:01] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:29:01] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a0d09477-11vcYt.tmp
+[2024-10-11 12:29:01] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/is-it-good-to-park-your-car-in-the-shade/]]>?simply_static_page=24
+[2024-10-11 12:29:01] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/is-it-good-to-park-your-car-in-the-shade/]]>?simply_static_page=24
+[2024-10-11 12:29:02] [class-ss-url-fetcher.php:103] Filesize: 124578 bytes
+[2024-10-11 12:29:02] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:02] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:02] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a0e5fd4a-IQ2yav.tmp
+[2024-10-11 12:29:02] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/is-it-good-to-park-your-car-in-the-shade/]]>
+[2024-10-11 12:29:04] [class-ss-url-fetcher.php:103] Filesize: 124544 bytes
+[2024-10-11 12:29:04] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:04] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:04] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Arch-design-Parking-shades.webp]]>
+[2024-10-11 12:29:04] [class-ss-task.php:58] [PAGES STATUS] Remaining:41; Total: 198
+[2024-10-11 12:29:04] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:29:04] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a10c68f2-oe9XjF.tmp
+[2024-10-11 12:29:04] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/wp-content/uploads/2024/07/Arch-design-Parking-shades.webp]]>?simply_static_page=25
+[2024-10-11 12:29:04] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Arch-design-Parking-shades.webp]]>?simply_static_page=25
+[2024-10-11 12:29:06] [class-ss-url-fetcher.php:103] Filesize: 125680 bytes
+[2024-10-11 12:29:06] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:06] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:06] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a12d1ab2-7QsD7o.tmp
+[2024-10-11 12:29:06] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Arch-design-Parking-shades.webp]]>
+[2024-10-11 12:29:07] [class-ss-url-fetcher.php:103] Filesize: 125646 bytes
+[2024-10-11 12:29:07] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:07] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:07] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/quick-guide-to-know-benefits-of-sail-shades/]]>
+[2024-10-11 12:29:07] [class-ss-task.php:58] [PAGES STATUS] Remaining:40; Total: 198
+[2024-10-11 12:29:07] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:29:07] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a13e8393-jVCTNi.tmp
+[2024-10-11 12:29:07] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/quick-guide-to-know-benefits-of-sail-shades/]]>?simply_static_page=26
+[2024-10-11 12:29:07] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/quick-guide-to-know-benefits-of-sail-shades/]]>?simply_static_page=26
+[2024-10-11 12:29:09] [class-ss-url-fetcher.php:103] Filesize: 124605 bytes
+[2024-10-11 12:29:09] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:09] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:09] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a1502d12-PA722k.tmp
+[2024-10-11 12:29:09] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/quick-guide-to-know-benefits-of-sail-shades/]]>
+[2024-10-11 12:29:10] [class-ss-url-fetcher.php:103] Filesize: 124571 bytes
+[2024-10-11 12:29:10] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:10] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:10] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Sail-Type-Parking-Shade.webp]]>
+[2024-10-11 12:29:10] [class-ss-task.php:58] [PAGES STATUS] Remaining:39; Total: 198
+[2024-10-11 12:29:10] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:29:10] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a160e6e6-coirCT.tmp
+[2024-10-11 12:29:10] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/wp-content/uploads/2024/07/Sail-Type-Parking-Shade.webp]]>?simply_static_page=27
+[2024-10-11 12:29:10] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Sail-Type-Parking-Shade.webp]]>?simply_static_page=27
+[2024-10-11 12:29:12] [class-ss-url-fetcher.php:103] Filesize: 125653 bytes
+[2024-10-11 12:29:12] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:12] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:12] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a18a1799-iR8KHq.tmp
+[2024-10-11 12:29:12] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/Sail-Type-Parking-Shade.webp]]>
+[2024-10-11 12:29:13] [class-ss-url-fetcher.php:103] Filesize: 125619 bytes
+[2024-10-11 12:29:13] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:13] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:13] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/exploring-the-benefits-of-sail-shades-in-dubai/]]>
+[2024-10-11 12:29:13] [class-ss-task.php:58] [PAGES STATUS] Remaining:38; Total: 198
+[2024-10-11 12:29:13] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:29:13] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a19bfae2-mc4Xav.tmp
+[2024-10-11 12:29:13] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/exploring-the-benefits-of-sail-shades-in-dubai/]]>?simply_static_page=28
+[2024-10-11 12:29:13] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/exploring-the-benefits-of-sail-shades-in-dubai/]]>?simply_static_page=28
+[2024-10-11 12:29:14] [class-ss-url-fetcher.php:103] Filesize: 124632 bytes
+[2024-10-11 12:29:14] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:14] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:14] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a1aed85e-HgLs72.tmp
+[2024-10-11 12:29:14] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/exploring-the-benefits-of-sail-shades-in-dubai/]]>
+[2024-10-11 12:29:17] [class-ss-url-fetcher.php:103] Filesize: 124598 bytes
+[2024-10-11 12:29:17] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:17] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:17] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/sail-shade-benefits.webp]]>
+[2024-10-11 12:29:17] [class-ss-task.php:58] [PAGES STATUS] Remaining:37; Total: 198
+[2024-10-11 12:29:17] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:29:17] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a1d3c1b4-Flr1pq.tmp
+[2024-10-11 12:29:17] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/wp-content/uploads/2024/07/sail-shade-benefits.webp]]>?simply_static_page=29
+[2024-10-11 12:29:17] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/sail-shade-benefits.webp]]>?simply_static_page=29
+[2024-10-11 12:29:25] [class-ss-url-fetcher.php:103] Filesize: 125617 bytes
+[2024-10-11 12:29:25] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:25] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:25] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a252e1c1-lZWbXH.tmp
+[2024-10-11 12:29:25] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/wp-content/uploads/2024/07/sail-shade-benefits.webp]]>
+[2024-10-11 12:29:26] [class-ss-url-fetcher.php:103] Filesize: 125583 bytes
+[2024-10-11 12:29:26] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:26] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file
+[2024-10-11 12:29:26] [class-ss-fetch-urls-task.php:72] URL: https://mastertentsandshades.com/this-is-what-beautiful-pergolas-used-for/]]>
+[2024-10-11 12:29:26] [class-ss-task.php:58] [PAGES STATUS] Remaining:36; Total: 198
+[2024-10-11 12:29:26] [class-ss-fetch-urls-task.php:83] URL is not being excluded
+[2024-10-11 12:29:26] [class-ss-url-fetcher.php:94] Fetching URL and saving it to: /tmp/67091a26c3570-a8Vz1x.tmp
+[2024-10-11 12:29:26] [class-ss-page-handler.php:38] URL Prepared:https://mastertentsandshades.com/this-is-what-beautiful-pergolas-used-for/]]>?simply_static_page=30
+[2024-10-11 12:29:26] [class-ss-url-fetcher.php:251] Fetching URL: https://mastertentsandshades.com/this-is-what-beautiful-pergolas-used-for/]]>?simply_static_page=30
+[2024-10-11 12:29:28] [class-ss-url-fetcher.php:103] Filesize: 124578 bytes
+[2024-10-11 12:29:28] [class-ss-url-fetcher.php:119] http_status_code: 404 | content_type: text/html; charset=UTF-8
+[2024-10-11 12:29:28] [class-ss-url-fetcher.php:147] We weren't able to establish a filename; deleting temp file

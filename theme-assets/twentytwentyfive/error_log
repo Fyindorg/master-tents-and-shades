@@ -1,0 +1,12 @@
+[23-Aug-2025 04:35:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/mastpaer/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/mastpaer/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 04:49:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/mastpaer/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/mastpaer/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
+[23-Aug-2025 19:40:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/mastpaer/public_html/wp-content/themes/twentytwentyfive/functions.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/mastpaer/public_html/wp-content/themes/twentytwentyfive/functions.php on line 25
